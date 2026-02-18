@@ -16,6 +16,15 @@ gem.register("sokoban_sandbox", entry_point="roll.pipeline.agentic.env.sandbox:S
 gem.register("sokoban_native_env", entry_point="roll.pipeline.agentic.env.sokoban.native_env:SokobanNativeEnv")
 gem.register("deepeyes", entry_point="roll.pipeline.agentic.env.deepeyes:DeepEyesEnv")
 
+# EnvScaler environments (newly added)
+gem.register(env_id="envscaler_conv_env", 
+             entry_point="roll.pipeline.agentic.env.envscaler_env:EnvScalerConvRLEnv")
+gem.register(env_id="envscaler_non_conv_env", 
+             entry_point="roll.pipeline.agentic.env.envscaler_env:EnvScalerNonConvRLEnv")
+# BFCL environment (newly added)
+gem.register(env_id="bfcl", 
+             entry_point="roll.pipeline.agentic.env.bfcl_env:BfclEnv")
+
 try:
     # add webshop-minimal to PYTHONPATH
     import os
